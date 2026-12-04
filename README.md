@@ -1,4 +1,4 @@
-# 🤍 Vincenzo Del Sorbo (`@vindyboom`)
+# 🤍 Vincenzo Del Sorbo (`@vindyboom`) 
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vindyboom&style=flat-square&color=blue" alt="Profile views"/>
@@ -7,7 +7,7 @@
 
 ---
 
-## 👨‍🏫 Who I am
+## 👨‍🏫 Who I am 🇬🇧
 
 Hi! I'm **Vincenzo** — the kind of student who still gets excited when a `for` loop finally works… and then dares himself to build something in Java without googling every single method.
 
@@ -86,7 +86,7 @@ Listening to them while debugging is like deploying to production: stressful, ch
 
 ---
 
-## 👨‍🏫 Chi sono
+## 👨‍🏫 Chi sono 🇮🇹
 
 Ciao! Mi chiamo **Vincenzo**, e sì, sono quello studente che ancora esulta quando un `for` funziona al primo colpo… e poi si sfida a scrivere qualcosa in Java senza cercare ogni singolo metodo su Google.
 
