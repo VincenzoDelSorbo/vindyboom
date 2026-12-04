@@ -43,17 +43,18 @@ Listening to them while debugging is like deploying to production: stressful, ch
 > “When in doubt, open a terminal.  
 > And if The Living Tombstone drops a new song, close it and enjoy the track.”
 
-**Favorite tracks / Playlist vibe - TOP 10:**
-1 - My Ordinary Life
-2 - Discord 
-3 - I Wanna Be a Machine 
-4 - Five Night's At Freddy's
-5 - Squid Melody
-6 - I Got No Time
-7 - It's Been So Long
-8 - This Comes From Inside
-9 -  It Doesn't Matter
-10 - Cats
+**Favorite tracks - TOP 10:**
+
+1. My Ordinary Life  
+2. Discord  
+3. I Wanna Be a Machine  
+4. Five Nights at Freddy's  
+5. Squid Melody  
+6. I Got No Time  
+7. It's Been So Long  
+8. This Comes From Inside  
+9. It Doesn't Matter  
+10. Cats  
 
 ---
 
@@ -67,10 +68,10 @@ Listening to them while debugging is like deploying to production: stressful, ch
 
 ## 📂 Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| *Coming soon...* | School projects & personal experiments | Java, Python, JS |
-| *Coming soon...* | Small tools and learning exercises | C/C++, HTML/CSS |
+| Project              | Description                              | Tech                  |
+|----------------------|------------------------------------------|-----------------------|
+| *Coming soon...*     | School projects & personal experiments   | Java, Python, JS      |
+| *Coming soon...*     | Small tools and learning exercises       | C/C++, HTML/CSS       |
 
 > More projects will appear here as I keep coding.
 
@@ -122,16 +123,18 @@ Ascoltarli mentre debugghi è come scrivere software in produzione: pieno di ans
 > E se The Living Tombstone esce con una nuova canzone, chiudi tutto e goditi il pezzo.”
 
 **Brani preferiti - TOP 10:**
-1 - My Ordinary Life
-2 - Discord 
-3 - I Wanna Be a Machine 
-4 - Five Night's At Freddy's
-5 - Squid Melody
-6 - I Got No Time
-7 - It's Been So Long
-8 - This Comes From Inside
-9 -  It Doesn't Matter
-10 - Cats
+
+1. My Ordinary Life  
+2. Discord  
+3. I Wanna Be a Machine  
+4. Five Nights at Freddy's  
+5. Squid Melody  
+6. I Got No Time  
+7. It's Been So Long  
+8. This Comes From Inside  
+9. It Doesn't Matter  
+10. Cats  
+
 ---
 
 ## 🧠 Competenze
@@ -144,9 +147,9 @@ Ascoltarli mentre debugghi è come scrivere software in produzione: pieno di ans
 
 ## 📂 Progetti
 
-| Progetto | Descrizione | Tecnologie |
-|----------|-------------|------------|
-| *In arrivo...* | Progetti scolastici e sperimentazioni personali | Java, Python, JS , C , C++ |
-| *In arrivo...* | Piccoli tool ed esercizi di apprendimento | C/C++, HTML/CSS |
+| Progetto             | Descrizione                                      | Tecnologie            |
+|----------------------|--------------------------------------------------|-----------------------|
+| *In arrivo...*       | Progetti scolastici e sperimentazioni personali  | Java, Python, JS      |
+| *In arrivo...*       | Piccoli tool ed esercizi di apprendimento        | C/C++, HTML/CSS       |
 
 > Altri progetti compariranno qui man mano che continuo a programmare.
